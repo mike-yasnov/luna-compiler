@@ -1,0 +1,14 @@
+// Пример программы на языке Luna: рекурсивный факториал и цикл
+
+func factorial(n) {
+    if (n <= 1) {
+        return 1;
+    }
+    return n * factorial(n - 1);
+}
+
+var i = 1;
+while (i <= 6) {
+    print factorial(i);
+    i = i + 1;
+}
